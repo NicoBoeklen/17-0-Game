@@ -464,11 +464,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 13,
-          "pos_rank": 21,
+          "pos_rank": 20,
           "pos_total": 32,
-          "ovr": 79,
+          "ovr": 80,
           "grade": "B",
-          "stat_line": "#21 NFL OL • 63.8% Pass Block Win • 4.3 RB YPC (81 Rush YPG) • 8.0% Sack Rate"
+          "stat_line": "#20 NFL OL • 63.8% Pass Block Win • 4.3 RB YPC (81 Rush YPG) • 8.0% Sack Rate"
         },
         {
           "id": "ARI_DEF",
@@ -532,7 +532,7 @@
       "color": "#a71930",
       "alt_color": "#000000",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-      "record_2026": "3-9",
+      "record_2026": "3-10",
       "players": [
         {
           "id": "ATL_QB_4360423",
@@ -579,14 +579,14 @@
           "team": "ATL",
           "team_name": "Atlanta Falcons",
           "position": "QB",
-          "jersey": "",
+          "jersey": "6",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917792.png",
           "age": 29,
           "experience": 8,
           "college": "Duke",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 99,
+          "depth_order": 2,
           "search_rank": 132,
           "pts_ppr": 103.8,
           "ppg_ppr": 9.4,
@@ -970,12 +970,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 5,
+          "gp": 13,
+          "pos_rank": 6,
           "pos_total": 32,
-          "ovr": 94,
+          "ovr": 93,
           "grade": "A+",
-          "stat_line": "#5 NFL OL • 68.4% Pass Block Win • 4.8 RB YPC (113 Rush YPG) • 5.9% Sack Rate"
+          "stat_line": "#6 NFL OL • 68.4% Pass Block Win • 4.8 RB YPC (104 Rush YPG) • 5.9% Sack Rate"
         },
         {
           "id": "ATL_DEF",
@@ -995,12 +995,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 21,
+          "gp": 13,
+          "pos_rank": 23,
           "pos_total": 32,
-          "ovr": 79,
-          "grade": "B",
-          "stat_line": "#21 NFL Defense (2026/27) • 25.5 PPG Allowed (3-9)"
+          "ovr": 77,
+          "grade": "C+",
+          "stat_line": "#23 NFL Defense (2026/27) • 25.6 PPG Allowed (3-10)"
         },
         {
           "id": "ATL_HC",
@@ -1020,12 +1020,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 27,
+          "gp": 13,
+          "pos_rank": 28,
           "pos_total": 32,
-          "ovr": 73,
+          "ovr": 72,
           "grade": "C",
-          "stat_line": "#27 NFL Head Coach (2026/27) • Bilanz 3-9"
+          "stat_line": "#28 NFL Head Coach (2026/27) • Bilanz 3-10"
         }
       ]
     },
@@ -1050,7 +1050,7 @@
           "position": "QB",
           "jersey": "11",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2578570.png",
-          "age": 33,
+          "age": 34,
           "experience": 11,
           "college": "NC State",
           "status": "active",
@@ -1283,7 +1283,7 @@
           "college": "Minnesota",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 2,
+          "depth_order": 9,
           "search_rank": 203,
           "pts_ppr": 77.3,
           "ppg_ppr": 6.4,
@@ -1321,7 +1321,7 @@
           "college": "North Carolina",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 4,
+          "depth_order": 3,
           "search_rank": 650,
           "pts_ppr": 34.6,
           "ppg_ppr": 3.1,
@@ -1359,7 +1359,7 @@
           "college": "USC",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 3,
+          "depth_order": 2,
           "search_rank": 147,
           "pts_ppr": 27.0,
           "ppg_ppr": 3.4,
@@ -1503,11 +1503,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 25,
+          "pos_rank": 26,
           "pos_total": 32,
-          "ovr": 75,
-          "grade": "C+",
-          "stat_line": "#25 NFL Defense (2026/27) • 26.7 PPG Allowed (4-8)"
+          "ovr": 74,
+          "grade": "C",
+          "stat_line": "#26 NFL Defense (2026/27) • 26.7 PPG Allowed (4-8)"
         },
         {
           "id": "BAL_HC",
@@ -1985,11 +1985,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 6,
+          "pos_rank": 5,
           "pos_total": 32,
-          "ovr": 93,
+          "ovr": 94,
           "grade": "A+",
-          "stat_line": "#6 NFL OL • 69.2% Pass Block Win • 4.6 RB YPC (109 Rush YPG) • 5.8% Sack Rate"
+          "stat_line": "#5 NFL OL • 69.2% Pass Block Win • 4.6 RB YPC (109 Rush YPG) • 5.8% Sack Rate"
         },
         {
           "id": "BUF_DEF",
@@ -2411,7 +2411,7 @@
           "college": "Georgia Tech",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 1,
+          "depth_order": 5,
           "search_rank": 355,
           "pts_ppr": 103.0,
           "ppg_ppr": 8.6,
@@ -2449,7 +2449,7 @@
           "college": "Notre Dame",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 2,
+          "depth_order": 1,
           "search_rank": 597,
           "pts_ppr": 78.0,
           "ppg_ppr": 6.5,
@@ -2542,11 +2542,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 18,
+          "pos_rank": 17,
           "pos_total": 32,
-          "ovr": 82,
-          "grade": "B",
-          "stat_line": "#18 NFL Head Coach (2026/27) • Bilanz 6-6"
+          "ovr": 83,
+          "grade": "B+",
+          "stat_line": "#17 NFL Head Coach (2026/27) • Bilanz 6-6"
         }
       ]
     },
@@ -2652,7 +2652,7 @@
           "college": "Georgia",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 1,
+          "depth_order": 4,
           "search_rank": 46,
           "pts_ppr": 198.4,
           "ppg_ppr": 16.5,
@@ -2690,7 +2690,7 @@
           "college": "Rutgers",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 2,
+          "depth_order": 1,
           "search_rank": 61,
           "pts_ppr": 84.8,
           "ppg_ppr": 12.1,
@@ -2799,7 +2799,7 @@
           "position": "WR",
           "jersey": "10",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685278.png",
-          "age": 22,
+          "age": 23,
           "experience": 2,
           "college": "Missouri",
           "status": "active",
@@ -3506,11 +3506,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 24,
+          "pos_rank": 23,
           "pos_total": 32,
-          "ovr": 76,
+          "ovr": 77,
           "grade": "C+",
-          "stat_line": "#24 NFL OL • 58.5% Pass Block Win • 3.9 RB YPC (70 Rush YPG) • 6.3% Sack Rate"
+          "stat_line": "#23 NFL OL • 58.5% Pass Block Win • 3.9 RB YPC (70 Rush YPG) • 6.3% Sack Rate"
         },
         {
           "id": "CIN_DEF",
@@ -3574,7 +3574,7 @@
       "color": "#472a08",
       "alt_color": "#ff3c00",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-      "record_2026": "7-5",
+      "record_2026": "8-5",
       "players": [
         {
           "id": "CLE_QB_3122840",
@@ -4012,12 +4012,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
+          "gp": 13,
           "pos_rank": 31,
           "pos_total": 32,
           "ovr": 69,
           "grade": "D",
-          "stat_line": "#31 NFL OL • 56.8% Pass Block Win • 3.8 RB YPC (58 Rush YPG) • 9.8% Sack Rate"
+          "stat_line": "#31 NFL OL • 56.8% Pass Block Win • 3.8 RB YPC (53 Rush YPG) • 9.8% Sack Rate"
         },
         {
           "id": "CLE_DEF",
@@ -4037,12 +4037,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 11,
+          "gp": 13,
+          "pos_rank": 10,
           "pos_total": 32,
-          "ovr": 88,
+          "ovr": 89,
           "grade": "A",
-          "stat_line": "#11 NFL Defense (2026/27) • 20.5 PPG Allowed (7-5)"
+          "stat_line": "#10 NFL Defense (2026/27) • 19.9 PPG Allowed (8-5)"
         },
         {
           "id": "CLE_HC",
@@ -4062,12 +4062,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 16,
+          "gp": 13,
+          "pos_rank": 14,
           "pos_total": 32,
-          "ovr": 83,
+          "ovr": 85,
           "grade": "B+",
-          "stat_line": "#16 NFL Head Coach (2026/27) • Bilanz 7-5"
+          "stat_line": "#14 NFL Head Coach (2026/27) • Bilanz 8-5"
         }
       ]
     },
@@ -4545,11 +4545,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 13,
-          "pos_rank": 31,
+          "pos_rank": 30,
           "pos_total": 32,
-          "ovr": 69,
+          "ovr": 70,
           "grade": "D",
-          "stat_line": "#31 NFL Defense (2026/27) • 29.8 PPG Allowed (5-8)"
+          "stat_line": "#30 NFL Defense (2026/27) • 29.8 PPG Allowed (5-8)"
         },
         {
           "id": "DAL_HC",
@@ -5052,11 +5052,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 10,
+          "pos_rank": 11,
           "pos_total": 32,
-          "ovr": 89,
+          "ovr": 88,
           "grade": "A",
-          "stat_line": "#10 NFL Defense (2026/27) • 20.6 PPG Allowed (9-3)"
+          "stat_line": "#11 NFL Defense (2026/27) • 20.6 PPG Allowed (9-3)"
         },
         {
           "id": "DEN_HC",
@@ -5095,7 +5095,7 @@
       "color": "#0076b6",
       "alt_color": "#bbbbbb",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-      "record_2026": "9-3",
+      "record_2026": "10-3",
       "players": [
         {
           "id": "DET_QB_3046779",
@@ -5187,7 +5187,7 @@
           "college": "Alabama",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 1,
+          "depth_order": 3,
           "search_rank": 1,
           "pts_ppr": 352.9,
           "ppg_ppr": 29.4,
@@ -5223,7 +5223,7 @@
           "age": 27,
           "experience": 5,
           "college": "Rutgers",
-          "status": "day-to-day",
+          "status": "active",
           "stat_season": "2025/26",
           "depth_order": 4,
           "search_rank": 151,
@@ -5263,7 +5263,7 @@
           "college": "Utah",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 2,
+          "depth_order": 1,
           "search_rank": 527,
           "pts_ppr": 43.9,
           "ppg_ppr": 3.7,
@@ -5533,12 +5533,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
+          "gp": 13,
           "pos_rank": 1,
           "pos_total": 32,
           "ovr": 98,
           "grade": "S",
-          "stat_line": "#1 NFL OL • 72.5% Pass Block Win • 4.8 RB YPC (169 Rush YPG) • 5.2% Sack Rate"
+          "stat_line": "#1 NFL OL • 72.5% Pass Block Win • 4.8 RB YPC (156 Rush YPG) • 5.2% Sack Rate"
         },
         {
           "id": "DET_DEF",
@@ -5558,12 +5558,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
+          "gp": 13,
           "pos_rank": 13,
           "pos_total": 32,
           "ovr": 86,
           "grade": "B+",
-          "stat_line": "#13 NFL Defense (2026/27) • 22.6 PPG Allowed (9-3)"
+          "stat_line": "#13 NFL Defense (2026/27) • 22.7 PPG Allowed (10-3)"
         },
         {
           "id": "DET_HC",
@@ -5583,12 +5583,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 6,
+          "gp": 13,
+          "pos_rank": 5,
           "pos_total": 32,
-          "ovr": 93,
+          "ovr": 94,
           "grade": "A+",
-          "stat_line": "#6 NFL Head Coach (2026/27) • Bilanz 9-3"
+          "stat_line": "#5 NFL Head Coach (2026/27) • Bilanz 10-3"
         }
       ]
     },
@@ -6066,11 +6066,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 16,
+          "pos_rank": 15,
           "pos_total": 32,
-          "ovr": 83,
+          "ovr": 84,
           "grade": "B+",
-          "stat_line": "#16 NFL Defense (2026/27) • 22.2 PPG Allowed (7-5)"
+          "stat_line": "#15 NFL Defense (2026/27) • 22.2 PPG Allowed (7-5)"
         },
         {
           "id": "GB_HC",
@@ -6091,11 +6091,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 14,
+          "pos_rank": 15,
           "pos_total": 32,
-          "ovr": 85,
+          "ovr": 84,
           "grade": "B+",
-          "stat_line": "#14 NFL Head Coach (2026/27) • Bilanz 7-5"
+          "stat_line": "#15 NFL Head Coach (2026/27) • Bilanz 7-5"
         }
       ]
     },
@@ -6109,7 +6109,7 @@
       "color": "#021018",
       "alt_color": "#eb0028",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-      "record_2026": "5-7",
+      "record_2026": "5-8",
       "players": [
         {
           "id": "HOU_QB_4432577",
@@ -6275,7 +6275,7 @@
           "age": 27,
           "experience": 1,
           "college": "Louisville",
-          "status": "practice-squad",
+          "status": "active",
           "stat_season": "2026/27",
           "depth_order": 5,
           "search_rank": 643,
@@ -6547,12 +6547,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
+          "gp": 13,
           "pos_rank": 26,
           "pos_total": 32,
           "ovr": 74,
           "grade": "C",
-          "stat_line": "#26 NFL OL • 59.4% Pass Block Win • 3.7 RB YPC (65 Rush YPG) • 6.4% Sack Rate"
+          "stat_line": "#26 NFL OL • 59.4% Pass Block Win • 3.7 RB YPC (60 Rush YPG) • 6.4% Sack Rate"
         },
         {
           "id": "HOU_DEF",
@@ -6572,12 +6572,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 14,
+          "gp": 13,
+          "pos_rank": 16,
           "pos_total": 32,
-          "ovr": 85,
+          "ovr": 83,
           "grade": "B+",
-          "stat_line": "#14 NFL Defense (2026/27) • 21.5 PPG Allowed (5-7)"
+          "stat_line": "#16 NFL Defense (2026/27) • 21.5 PPG Allowed (5-8)"
         },
         {
           "id": "HOU_HC",
@@ -6597,12 +6597,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 17,
+          "gp": 13,
+          "pos_rank": 19,
           "pos_total": 32,
-          "ovr": 83,
-          "grade": "B+",
-          "stat_line": "#17 NFL Head Coach (2026/27) • Bilanz 5-7"
+          "ovr": 81,
+          "grade": "B",
+          "stat_line": "#19 NFL Head Coach (2026/27) • Bilanz 5-8"
         }
       ]
     },
@@ -6616,7 +6616,7 @@
       "color": "#003b75",
       "alt_color": "#ffffff",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-      "record_2026": "3-9",
+      "record_2026": "4-9",
       "players": [
         {
           "id": "IND_QB_4429084",
@@ -7054,12 +7054,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 7,
+          "gp": 13,
+          "pos_rank": 8,
           "pos_total": 32,
-          "ovr": 92,
+          "ovr": 91,
           "grade": "A+",
-          "stat_line": "#7 NFL OL • 65.5% Pass Block Win • 4.5 RB YPC (103 Rush YPG) • 4.0% Sack Rate"
+          "stat_line": "#8 NFL OL • 65.5% Pass Block Win • 4.5 RB YPC (95 Rush YPG) • 4.0% Sack Rate"
         },
         {
           "id": "IND_DEF",
@@ -7079,12 +7079,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 28,
+          "gp": 13,
+          "pos_rank": 21,
           "pos_total": 32,
-          "ovr": 72,
-          "grade": "C",
-          "stat_line": "#28 NFL Defense (2026/27) • 27.6 PPG Allowed (3-9)"
+          "ovr": 79,
+          "grade": "B",
+          "stat_line": "#21 NFL Defense (2026/27) • 25.5 PPG Allowed (4-9)"
         },
         {
           "id": "IND_HC",
@@ -7104,12 +7104,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 28,
+          "gp": 13,
+          "pos_rank": 25,
           "pos_total": 32,
-          "ovr": 72,
-          "grade": "C",
-          "stat_line": "#28 NFL Head Coach (2026/27) • Bilanz 3-9"
+          "ovr": 75,
+          "grade": "C+",
+          "stat_line": "#25 NFL Head Coach (2026/27) • Bilanz 4-9"
         }
       ]
     },
@@ -7329,7 +7329,7 @@
           "college": "Penn State",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 1,
+          "depth_order": 7,
           "search_rank": 68,
           "pts_ppr": 156.1,
           "ppg_ppr": 15.6,
@@ -7367,7 +7367,7 @@
           "college": "NC State",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 2,
+          "depth_order": 1,
           "search_rank": 77,
           "pts_ppr": 123.8,
           "ppg_ppr": 10.3,
@@ -7405,7 +7405,7 @@
           "college": "Baylor",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 3,
+          "depth_order": 2,
           "search_rank": 656,
           "pts_ppr": 70.7,
           "ppg_ppr": 5.9,
@@ -7443,7 +7443,7 @@
           "college": "LSU",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 4,
+          "depth_order": 3,
           "search_rank": 75,
           "pts_ppr": 50.1,
           "ppg_ppr": 4.2,
@@ -7612,11 +7612,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 5,
+          "pos_rank": 6,
           "pos_total": 32,
-          "ovr": 94,
+          "ovr": 93,
           "grade": "A+",
-          "stat_line": "#5 NFL Head Coach (2026/27) • Bilanz 8-4"
+          "stat_line": "#6 NFL Head Coach (2026/27) • Bilanz 8-4"
         }
       ]
     },
@@ -9108,11 +9108,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 27,
+          "pos_rank": 28,
           "pos_total": 32,
-          "ovr": 73,
+          "ovr": 72,
           "grade": "C",
-          "stat_line": "#27 NFL Defense (2026/27) • 26.8 PPG Allowed (1-11)"
+          "stat_line": "#28 NFL Defense (2026/27) • 26.8 PPG Allowed (1-11)"
         },
         {
           "id": "LAC_HC",
@@ -9750,7 +9750,7 @@
           "college": "Oklahoma State",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 1,
+          "depth_order": 6,
           "search_rank": 385,
           "pts_ppr": 127.7,
           "ppg_ppr": 10.6,
@@ -9788,7 +9788,7 @@
           "college": "Texas A&M",
           "status": "day-to-day",
           "stat_season": "2026/27",
-          "depth_order": 5,
+          "depth_order": 4,
           "search_rank": 8,
           "pts_ppr": 24.6,
           "ppg_ppr": 8.2,
@@ -9826,7 +9826,7 @@
           "college": "Penn State",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 3,
+          "depth_order": 2,
           "search_rank": 157,
           "pts_ppr": 13.3,
           "ppg_ppr": 1.2,
@@ -10122,11 +10122,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 26,
+          "pos_rank": 27,
           "pos_total": 32,
-          "ovr": 74,
+          "ovr": 73,
           "grade": "C",
-          "stat_line": "#26 NFL Defense (2026/27) • 26.2 PPG Allowed (1-11)"
+          "stat_line": "#27 NFL Defense (2026/27) • 26.2 PPG Allowed (1-11)"
         },
         {
           "id": "MIA_HC",
@@ -11136,11 +11136,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 13,
-          "pos_rank": 15,
+          "pos_rank": 14,
           "pos_total": 32,
-          "ovr": 84,
+          "ovr": 85,
           "grade": "B+",
-          "stat_line": "#15 NFL Defense (2026/27) • 22.0 PPG Allowed (7-6)"
+          "stat_line": "#14 NFL Defense (2026/27) • 22.0 PPG Allowed (7-6)"
         },
         {
           "id": "NE_HC",
@@ -11161,11 +11161,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 13,
-          "pos_rank": 15,
+          "pos_rank": 16,
           "pos_total": 32,
-          "ovr": 84,
+          "ovr": 83,
           "grade": "B+",
-          "stat_line": "#15 NFL Head Coach (2026/27) • Bilanz 7-6"
+          "stat_line": "#16 NFL Head Coach (2026/27) • Bilanz 7-6"
         }
       ]
     },
@@ -11499,7 +11499,7 @@
           "college": "North Dakota State",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 4,
+          "depth_order": 10,
           "search_rank": 486,
           "pts_ppr": 20.8,
           "ppg_ppr": 1.7,
@@ -11643,11 +11643,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 23,
+          "pos_rank": 24,
           "pos_total": 32,
-          "ovr": 77,
+          "ovr": 76,
           "grade": "C+",
-          "stat_line": "#23 NFL Defense (2026/27) • 25.8 PPG Allowed (3-9)"
+          "stat_line": "#24 NFL Defense (2026/27) • 25.8 PPG Allowed (3-9)"
         },
         {
           "id": "NO_HC",
@@ -11668,11 +11668,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 26,
+          "pos_rank": 27,
           "pos_total": 32,
-          "ovr": 74,
+          "ovr": 73,
           "grade": "C",
-          "stat_line": "#26 NFL Head Coach (2026/27) • Bilanz 3-9"
+          "stat_line": "#27 NFL Head Coach (2026/27) • Bilanz 3-9"
         }
       ]
     },
@@ -11814,9 +11814,9 @@
           "age": 27,
           "experience": 3,
           "college": "Purdue",
-          "status": "day-to-day",
+          "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 5,
+          "depth_order": 4,
           "search_rank": 110,
           "pts_ppr": 31.9,
           "ppg_ppr": 4.6,
@@ -12632,11 +12632,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 22,
+          "pos_rank": 21,
           "pos_total": 32,
-          "ovr": 78,
-          "grade": "C+",
-          "stat_line": "#22 NFL OL • 61.5% Pass Block Win • 4.3 RB YPC (99 Rush YPG) • 7.9% Sack Rate"
+          "ovr": 79,
+          "grade": "B",
+          "stat_line": "#21 NFL OL • 61.5% Pass Block Win • 4.3 RB YPC (99 Rush YPG) • 7.9% Sack Rate"
         },
         {
           "id": "NYJ_DEF",
@@ -12700,7 +12700,7 @@
       "color": "#06424d",
       "alt_color": "#000000",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-      "record_2026": "4-8",
+      "record_2026": "4-9",
       "players": [
         {
           "id": "PHI_QB_4040715",
@@ -12866,7 +12866,7 @@
           "age": 24,
           "experience": 4,
           "college": "Auburn",
-          "status": "day-to-day",
+          "status": "active",
           "stat_season": "2026/27",
           "depth_order": 4,
           "search_rank": 147,
@@ -13138,12 +13138,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
+          "gp": 13,
           "pos_rank": 16,
           "pos_total": 32,
           "ovr": 83,
           "grade": "B+",
-          "stat_line": "#16 NFL OL • 71.8% Pass Block Win • 4.4 RB YPC (59 Rush YPG) • 7.6% Sack Rate"
+          "stat_line": "#16 NFL OL • 71.8% Pass Block Win • 4.4 RB YPC (55 Rush YPG) • 7.6% Sack Rate"
         },
         {
           "id": "PHI_DEF",
@@ -13163,12 +13163,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 24,
+          "gp": 13,
+          "pos_rank": 25,
           "pos_total": 32,
-          "ovr": 76,
+          "ovr": 75,
           "grade": "C+",
-          "stat_line": "#24 NFL Defense (2026/27) • 26.2 PPG Allowed (4-8)"
+          "stat_line": "#25 NFL Defense (2026/27) • 26.2 PPG Allowed (4-9)"
         },
         {
           "id": "PHI_HC",
@@ -13188,12 +13188,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 25,
+          "gp": 13,
+          "pos_rank": 26,
           "pos_total": 32,
-          "ovr": 75,
-          "grade": "C+",
-          "stat_line": "#25 NFL Head Coach (2026/27) • Bilanz 4-8"
+          "ovr": 74,
+          "grade": "C",
+          "stat_line": "#26 NFL Head Coach (2026/27) • Bilanz 4-9"
         }
       ]
     },
@@ -14972,7 +14972,7 @@
           "college": "Penn State",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 2,
+          "depth_order": 6,
           "search_rank": 88,
           "pts_ppr": 76.5,
           "ppg_ppr": 6.4,
@@ -15010,7 +15010,7 @@
           "college": "Georgia State",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 3,
+          "depth_order": 2,
           "search_rank": 196,
           "pts_ppr": 69.7,
           "ppg_ppr": 5.8,
@@ -15048,7 +15048,7 @@
           "college": "Oregon",
           "status": "active",
           "stat_season": "2026/27",
-          "depth_order": 4,
+          "depth_order": 3,
           "search_rank": 674,
           "pts_ppr": 50.5,
           "ppg_ppr": 4.2,
@@ -15167,11 +15167,11 @@
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
           "gp": 12,
-          "pos_rank": 8,
+          "pos_rank": 7,
           "pos_total": 32,
-          "ovr": 91,
+          "ovr": 92,
           "grade": "A+",
-          "stat_line": "#8 NFL OL • 69.5% Pass Block Win • 4.8 RB YPC (127 Rush YPG) • 7.7% Sack Rate"
+          "stat_line": "#7 NFL OL • 69.5% Pass Block Win • 4.8 RB YPC (127 Rush YPG) • 7.7% Sack Rate"
         },
         {
           "id": "TB_DEF",
@@ -15235,7 +15235,7 @@
       "color": "#4495d2",
       "alt_color": "#001532",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-      "record_2026": "2-10",
+      "record_2026": "2-11",
       "players": [
         {
           "id": "TEN_QB_4688380",
@@ -15673,12 +15673,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 23,
+          "gp": 13,
+          "pos_rank": 24,
           "pos_total": 32,
-          "ovr": 77,
+          "ovr": 76,
           "grade": "C+",
-          "stat_line": "#23 NFL OL • 54.8% Pass Block Win • 4.1 RB YPC (86 Rush YPG) • 6.6% Sack Rate"
+          "stat_line": "#24 NFL OL • 54.8% Pass Block Win • 4.1 RB YPC (79 Rush YPG) • 6.6% Sack Rate"
         },
         {
           "id": "TEN_DEF",
@@ -15698,12 +15698,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 30,
+          "gp": 13,
+          "pos_rank": 31,
           "pos_total": 32,
-          "ovr": 70,
+          "ovr": 69,
           "grade": "D",
-          "stat_line": "#30 NFL Defense (2026/27) • 28.9 PPG Allowed (2-10)"
+          "stat_line": "#31 NFL Defense (2026/27) • 29.1 PPG Allowed (2-11)"
         },
         {
           "id": "TEN_HC",
@@ -15723,12 +15723,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
+          "gp": 13,
           "pos_rank": 30,
           "pos_total": 32,
           "ovr": 70,
           "grade": "D",
-          "stat_line": "#30 NFL Head Coach (2026/27) • Bilanz 2-10"
+          "stat_line": "#30 NFL Head Coach (2026/27) • Bilanz 2-11"
         }
       ]
     },
@@ -15742,7 +15742,7 @@
       "color": "#5a1414",
       "alt_color": "#ffb612",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-      "record_2026": "5-6-1",
+      "record_2026": "6-6-1",
       "players": [
         {
           "id": "WAS_QB_4426348",
@@ -16180,12 +16180,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 20,
+          "gp": 13,
+          "pos_rank": 22,
           "pos_total": 32,
-          "ovr": 80,
-          "grade": "B",
-          "stat_line": "#20 NFL OL • 63.5% Pass Block Win • 4.0 RB YPC (69 Rush YPG) • 6.7% Sack Rate"
+          "ovr": 78,
+          "grade": "C+",
+          "stat_line": "#22 NFL OL • 63.5% Pass Block Win • 4.0 RB YPC (63 Rush YPG) • 6.7% Sack Rate"
         },
         {
           "id": "WAS_DEF",
@@ -16205,12 +16205,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
+          "gp": 13,
           "pos_rank": 19,
           "pos_total": 32,
           "ovr": 81,
           "grade": "B",
-          "stat_line": "#19 NFL Defense (2026/27) • 23.9 PPG Allowed (5-6-1)"
+          "stat_line": "#19 NFL Defense (2026/27) • 23.5 PPG Allowed (6-6-1)"
         },
         {
           "id": "WAS_HC",
@@ -16230,12 +16230,12 @@
           "is_starter": true,
           "pts_ppr": 0.0,
           "ppg_ppr": 0.0,
-          "gp": 12,
-          "pos_rank": 19,
+          "gp": 13,
+          "pos_rank": 18,
           "pos_total": 32,
-          "ovr": 81,
+          "ovr": 82,
           "grade": "B",
-          "stat_line": "#19 NFL Head Coach (2026/27) • Bilanz 5-6-1"
+          "stat_line": "#18 NFL Head Coach (2026/27) • Bilanz 6-6-1"
         }
       ]
     }
@@ -17924,7 +17924,7 @@
         "ovr": 98,
         "grade": "S",
         "pts_ppr": 0.0,
-        "stat_line": "#1 NFL OL • 72.5% Pass Block Win • 4.8 RB YPC (169 Rush YPG) • 5.2% Sack Rate",
+        "stat_line": "#1 NFL OL • 72.5% Pass Block Win • 4.8 RB YPC (156 Rush YPG) • 5.2% Sack Rate",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png"
       },
       {
@@ -17967,56 +17967,56 @@
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png"
       },
       {
-        "id": "ATL_OL",
-        "name": "Atlanta Falcons OL",
-        "team": "ATL",
+        "id": "BUF_OL",
+        "name": "Buffalo Bills OL",
+        "team": "BUF",
         "position": "OL",
         "pos_rank": 5,
         "pos_total": 32,
         "ovr": 94,
         "grade": "A+",
         "pts_ppr": 0.0,
-        "stat_line": "#5 NFL OL • 68.4% Pass Block Win • 4.8 RB YPC (113 Rush YPG) • 5.9% Sack Rate",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png"
+        "stat_line": "#5 NFL OL • 69.2% Pass Block Win • 4.6 RB YPC (109 Rush YPG) • 5.8% Sack Rate",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png"
       },
       {
-        "id": "BUF_OL",
-        "name": "Buffalo Bills OL",
-        "team": "BUF",
+        "id": "ATL_OL",
+        "name": "Atlanta Falcons OL",
+        "team": "ATL",
         "position": "OL",
         "pos_rank": 6,
         "pos_total": 32,
         "ovr": 93,
         "grade": "A+",
         "pts_ppr": 0.0,
-        "stat_line": "#6 NFL OL • 69.2% Pass Block Win • 4.6 RB YPC (109 Rush YPG) • 5.8% Sack Rate",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png"
-      },
-      {
-        "id": "IND_OL",
-        "name": "Indianapolis Colts OL",
-        "team": "IND",
-        "position": "OL",
-        "pos_rank": 7,
-        "pos_total": 32,
-        "ovr": 92,
-        "grade": "A+",
-        "pts_ppr": 0.0,
-        "stat_line": "#7 NFL OL • 65.5% Pass Block Win • 4.5 RB YPC (103 Rush YPG) • 4.0% Sack Rate",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
+        "stat_line": "#6 NFL OL • 68.4% Pass Block Win • 4.8 RB YPC (104 Rush YPG) • 5.9% Sack Rate",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png"
       },
       {
         "id": "TB_OL",
         "name": "Tampa Bay Buccaneers OL",
         "team": "TB",
         "position": "OL",
+        "pos_rank": 7,
+        "pos_total": 32,
+        "ovr": 92,
+        "grade": "A+",
+        "pts_ppr": 0.0,
+        "stat_line": "#7 NFL OL • 69.5% Pass Block Win • 4.8 RB YPC (127 Rush YPG) • 7.7% Sack Rate",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png"
+      },
+      {
+        "id": "IND_OL",
+        "name": "Indianapolis Colts OL",
+        "team": "IND",
+        "position": "OL",
         "pos_rank": 8,
         "pos_total": 32,
         "ovr": 91,
         "grade": "A+",
         "pts_ppr": 0.0,
-        "stat_line": "#8 NFL OL • 69.5% Pass Block Win • 4.8 RB YPC (127 Rush YPG) • 7.7% Sack Rate",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png"
+        "stat_line": "#8 NFL OL • 65.5% Pass Block Win • 4.5 RB YPC (95 Rush YPG) • 4.0% Sack Rate",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
       },
       {
         "id": "SF_OL",
@@ -18119,7 +18119,7 @@
         "ovr": 83,
         "grade": "B+",
         "pts_ppr": 0.0,
-        "stat_line": "#16 NFL OL • 71.8% Pass Block Win • 4.4 RB YPC (59 Rush YPG) • 7.6% Sack Rate",
+        "stat_line": "#16 NFL OL • 71.8% Pass Block Win • 4.4 RB YPC (55 Rush YPG) • 7.6% Sack Rate",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png"
       },
       {
@@ -18162,29 +18162,16 @@
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png"
       },
       {
-        "id": "WAS_OL",
-        "name": "Washington Commanders OL",
-        "team": "WAS",
+        "id": "ARI_OL",
+        "name": "Arizona Cardinals OL",
+        "team": "ARI",
         "position": "OL",
         "pos_rank": 20,
         "pos_total": 32,
         "ovr": 80,
         "grade": "B",
         "pts_ppr": 0.0,
-        "stat_line": "#20 NFL OL • 63.5% Pass Block Win • 4.0 RB YPC (69 Rush YPG) • 6.7% Sack Rate",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png"
-      },
-      {
-        "id": "ARI_OL",
-        "name": "Arizona Cardinals OL",
-        "team": "ARI",
-        "position": "OL",
-        "pos_rank": 21,
-        "pos_total": 32,
-        "ovr": 79,
-        "grade": "B",
-        "pts_ppr": 0.0,
-        "stat_line": "#21 NFL OL • 63.8% Pass Block Win • 4.3 RB YPC (81 Rush YPG) • 8.0% Sack Rate",
+        "stat_line": "#20 NFL OL • 63.8% Pass Block Win • 4.3 RB YPC (81 Rush YPG) • 8.0% Sack Rate",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png"
       },
       {
@@ -18192,39 +18179,52 @@
         "name": "New York Jets OL",
         "team": "NYJ",
         "position": "OL",
+        "pos_rank": 21,
+        "pos_total": 32,
+        "ovr": 79,
+        "grade": "B",
+        "pts_ppr": 0.0,
+        "stat_line": "#21 NFL OL • 61.5% Pass Block Win • 4.3 RB YPC (99 Rush YPG) • 7.9% Sack Rate",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png"
+      },
+      {
+        "id": "WAS_OL",
+        "name": "Washington Commanders OL",
+        "team": "WAS",
+        "position": "OL",
         "pos_rank": 22,
         "pos_total": 32,
         "ovr": 78,
         "grade": "C+",
         "pts_ppr": 0.0,
-        "stat_line": "#22 NFL OL • 61.5% Pass Block Win • 4.3 RB YPC (99 Rush YPG) • 7.9% Sack Rate",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png"
-      },
-      {
-        "id": "TEN_OL",
-        "name": "Tennessee Titans OL",
-        "team": "TEN",
-        "position": "OL",
-        "pos_rank": 23,
-        "pos_total": 32,
-        "ovr": 77,
-        "grade": "C+",
-        "pts_ppr": 0.0,
-        "stat_line": "#23 NFL OL • 54.8% Pass Block Win • 4.1 RB YPC (86 Rush YPG) • 6.6% Sack Rate",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png"
+        "stat_line": "#22 NFL OL • 63.5% Pass Block Win • 4.0 RB YPC (63 Rush YPG) • 6.7% Sack Rate",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png"
       },
       {
         "id": "CIN_OL",
         "name": "Cincinnati Bengals OL",
         "team": "CIN",
         "position": "OL",
+        "pos_rank": 23,
+        "pos_total": 32,
+        "ovr": 77,
+        "grade": "C+",
+        "pts_ppr": 0.0,
+        "stat_line": "#23 NFL OL • 58.5% Pass Block Win • 3.9 RB YPC (70 Rush YPG) • 6.3% Sack Rate",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png"
+      },
+      {
+        "id": "TEN_OL",
+        "name": "Tennessee Titans OL",
+        "team": "TEN",
+        "position": "OL",
         "pos_rank": 24,
         "pos_total": 32,
         "ovr": 76,
         "grade": "C+",
         "pts_ppr": 0.0,
-        "stat_line": "#24 NFL OL • 58.5% Pass Block Win • 3.9 RB YPC (70 Rush YPG) • 6.3% Sack Rate",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png"
+        "stat_line": "#24 NFL OL • 54.8% Pass Block Win • 4.1 RB YPC (79 Rush YPG) • 6.6% Sack Rate",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png"
       },
       {
         "id": "MIA_OL",
@@ -18249,7 +18249,7 @@
         "ovr": 74,
         "grade": "C",
         "pts_ppr": 0.0,
-        "stat_line": "#26 NFL OL • 59.4% Pass Block Win • 3.7 RB YPC (65 Rush YPG) • 6.4% Sack Rate",
+        "stat_line": "#26 NFL OL • 59.4% Pass Block Win • 3.7 RB YPC (60 Rush YPG) • 6.4% Sack Rate",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
       },
       {
@@ -18314,7 +18314,7 @@
         "ovr": 69,
         "grade": "D",
         "pts_ppr": 0.0,
-        "stat_line": "#31 NFL OL • 56.8% Pass Block Win • 3.8 RB YPC (58 Rush YPG) • 9.8% Sack Rate",
+        "stat_line": "#31 NFL OL • 56.8% Pass Block Win • 3.8 RB YPC (53 Rush YPG) • 9.8% Sack Rate",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
       },
       {
@@ -18450,30 +18450,30 @@
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png"
       },
       {
-        "id": "DEN_DEF",
-        "name": "Denver Broncos Defense",
-        "team": "DEN",
+        "id": "CLE_DEF",
+        "name": "Cleveland Browns Defense",
+        "team": "CLE",
         "position": "DEF",
         "pos_rank": 10,
         "pos_total": 32,
         "ovr": 89,
         "grade": "A",
         "pts_ppr": 0.0,
-        "stat_line": "#10 NFL Defense (2026/27) • 20.6 PPG Allowed (9-3)",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
+        "stat_line": "#10 NFL Defense (2026/27) • 19.9 PPG Allowed (8-5)",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
       },
       {
-        "id": "CLE_DEF",
-        "name": "Cleveland Browns Defense",
-        "team": "CLE",
+        "id": "DEN_DEF",
+        "name": "Denver Broncos Defense",
+        "team": "DEN",
         "position": "DEF",
         "pos_rank": 11,
         "pos_total": 32,
         "ovr": 88,
         "grade": "A",
         "pts_ppr": 0.0,
-        "stat_line": "#11 NFL Defense (2026/27) • 20.5 PPG Allowed (7-5)",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
+        "stat_line": "#11 NFL Defense (2026/27) • 20.6 PPG Allowed (9-3)",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
       },
       {
         "id": "CIN_DEF",
@@ -18498,33 +18498,20 @@
         "ovr": 86,
         "grade": "B+",
         "pts_ppr": 0.0,
-        "stat_line": "#13 NFL Defense (2026/27) • 22.6 PPG Allowed (9-3)",
+        "stat_line": "#13 NFL Defense (2026/27) • 22.7 PPG Allowed (10-3)",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png"
-      },
-      {
-        "id": "HOU_DEF",
-        "name": "Houston Texans Defense",
-        "team": "HOU",
-        "position": "DEF",
-        "pos_rank": 14,
-        "pos_total": 32,
-        "ovr": 85,
-        "grade": "B+",
-        "pts_ppr": 0.0,
-        "stat_line": "#14 NFL Defense (2026/27) • 21.5 PPG Allowed (5-7)",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
       },
       {
         "id": "NE_DEF",
         "name": "New England Patriots Defense",
         "team": "NE",
         "position": "DEF",
-        "pos_rank": 15,
+        "pos_rank": 14,
         "pos_total": 32,
-        "ovr": 84,
+        "ovr": 85,
         "grade": "B+",
         "pts_ppr": 0.0,
-        "stat_line": "#15 NFL Defense (2026/27) • 22.0 PPG Allowed (7-6)",
+        "stat_line": "#14 NFL Defense (2026/27) • 22.0 PPG Allowed (7-6)",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
       },
       {
@@ -18532,13 +18519,26 @@
         "name": "Green Bay Packers Defense",
         "team": "GB",
         "position": "DEF",
+        "pos_rank": 15,
+        "pos_total": 32,
+        "ovr": 84,
+        "grade": "B+",
+        "pts_ppr": 0.0,
+        "stat_line": "#15 NFL Defense (2026/27) • 22.2 PPG Allowed (7-5)",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png"
+      },
+      {
+        "id": "HOU_DEF",
+        "name": "Houston Texans Defense",
+        "team": "HOU",
+        "position": "DEF",
         "pos_rank": 16,
         "pos_total": 32,
         "ovr": 83,
         "grade": "B+",
         "pts_ppr": 0.0,
-        "stat_line": "#16 NFL Defense (2026/27) • 22.2 PPG Allowed (7-5)",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png"
+        "stat_line": "#16 NFL Defense (2026/27) • 21.5 PPG Allowed (5-8)",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
       },
       {
         "id": "TB_DEF",
@@ -18576,7 +18576,7 @@
         "ovr": 81,
         "grade": "B",
         "pts_ppr": 0.0,
-        "stat_line": "#19 NFL Defense (2026/27) • 23.9 PPG Allowed (5-6-1)",
+        "stat_line": "#19 NFL Defense (2026/27) • 23.5 PPG Allowed (6-6-1)",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png"
       },
       {
@@ -18593,17 +18593,17 @@
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png"
       },
       {
-        "id": "ATL_DEF",
-        "name": "Atlanta Falcons Defense",
-        "team": "ATL",
+        "id": "IND_DEF",
+        "name": "Indianapolis Colts Defense",
+        "team": "IND",
         "position": "DEF",
         "pos_rank": 21,
         "pos_total": 32,
         "ovr": 79,
         "grade": "B",
         "pts_ppr": 0.0,
-        "stat_line": "#21 NFL Defense (2026/27) • 25.5 PPG Allowed (3-9)",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png"
+        "stat_line": "#21 NFL Defense (2026/27) • 25.5 PPG Allowed (4-9)",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
       },
       {
         "id": "CAR_DEF",
@@ -18619,16 +18619,29 @@
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png"
       },
       {
-        "id": "NO_DEF",
-        "name": "New Orleans Saints Defense",
-        "team": "NO",
+        "id": "ATL_DEF",
+        "name": "Atlanta Falcons Defense",
+        "team": "ATL",
         "position": "DEF",
         "pos_rank": 23,
         "pos_total": 32,
         "ovr": 77,
         "grade": "C+",
         "pts_ppr": 0.0,
-        "stat_line": "#23 NFL Defense (2026/27) • 25.8 PPG Allowed (3-9)",
+        "stat_line": "#23 NFL Defense (2026/27) • 25.6 PPG Allowed (3-10)",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png"
+      },
+      {
+        "id": "NO_DEF",
+        "name": "New Orleans Saints Defense",
+        "team": "NO",
+        "position": "DEF",
+        "pos_rank": 24,
+        "pos_total": 32,
+        "ovr": 76,
+        "grade": "C+",
+        "pts_ppr": 0.0,
+        "stat_line": "#24 NFL Defense (2026/27) • 25.8 PPG Allowed (3-9)",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png"
       },
       {
@@ -18636,12 +18649,12 @@
         "name": "Philadelphia Eagles Defense",
         "team": "PHI",
         "position": "DEF",
-        "pos_rank": 24,
+        "pos_rank": 25,
         "pos_total": 32,
-        "ovr": 76,
+        "ovr": 75,
         "grade": "C+",
         "pts_ppr": 0.0,
-        "stat_line": "#24 NFL Defense (2026/27) • 26.2 PPG Allowed (4-8)",
+        "stat_line": "#25 NFL Defense (2026/27) • 26.2 PPG Allowed (4-9)",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png"
       },
       {
@@ -18649,12 +18662,12 @@
         "name": "Baltimore Ravens Defense",
         "team": "BAL",
         "position": "DEF",
-        "pos_rank": 25,
+        "pos_rank": 26,
         "pos_total": 32,
-        "ovr": 75,
-        "grade": "C+",
+        "ovr": 74,
+        "grade": "C",
         "pts_ppr": 0.0,
-        "stat_line": "#25 NFL Defense (2026/27) • 26.7 PPG Allowed (4-8)",
+        "stat_line": "#26 NFL Defense (2026/27) • 26.7 PPG Allowed (4-8)",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png"
       },
       {
@@ -18662,12 +18675,12 @@
         "name": "Miami Dolphins Defense",
         "team": "MIA",
         "position": "DEF",
-        "pos_rank": 26,
+        "pos_rank": 27,
         "pos_total": 32,
-        "ovr": 74,
+        "ovr": 73,
         "grade": "C",
         "pts_ppr": 0.0,
-        "stat_line": "#26 NFL Defense (2026/27) • 26.2 PPG Allowed (1-11)",
+        "stat_line": "#27 NFL Defense (2026/27) • 26.2 PPG Allowed (1-11)",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png"
       },
       {
@@ -18675,26 +18688,13 @@
         "name": "Los Angeles Chargers Defense",
         "team": "LAC",
         "position": "DEF",
-        "pos_rank": 27,
-        "pos_total": 32,
-        "ovr": 73,
-        "grade": "C",
-        "pts_ppr": 0.0,
-        "stat_line": "#27 NFL Defense (2026/27) • 26.8 PPG Allowed (1-11)",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png"
-      },
-      {
-        "id": "IND_DEF",
-        "name": "Indianapolis Colts Defense",
-        "team": "IND",
-        "position": "DEF",
         "pos_rank": 28,
         "pos_total": 32,
         "ovr": 72,
         "grade": "C",
         "pts_ppr": 0.0,
-        "stat_line": "#28 NFL Defense (2026/27) • 27.6 PPG Allowed (3-9)",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
+        "stat_line": "#28 NFL Defense (2026/27) • 26.8 PPG Allowed (1-11)",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png"
       },
       {
         "id": "LV_DEF",
@@ -18710,30 +18710,30 @@
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png"
       },
       {
-        "id": "TEN_DEF",
-        "name": "Tennessee Titans Defense",
-        "team": "TEN",
+        "id": "DAL_DEF",
+        "name": "Dallas Cowboys Defense",
+        "team": "DAL",
         "position": "DEF",
         "pos_rank": 30,
         "pos_total": 32,
         "ovr": 70,
         "grade": "D",
         "pts_ppr": 0.0,
-        "stat_line": "#30 NFL Defense (2026/27) • 28.9 PPG Allowed (2-10)",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png"
+        "stat_line": "#30 NFL Defense (2026/27) • 29.8 PPG Allowed (5-8)",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png"
       },
       {
-        "id": "DAL_DEF",
-        "name": "Dallas Cowboys Defense",
-        "team": "DAL",
+        "id": "TEN_DEF",
+        "name": "Tennessee Titans Defense",
+        "team": "TEN",
         "position": "DEF",
         "pos_rank": 31,
         "pos_total": 32,
         "ovr": 69,
         "grade": "D",
         "pts_ppr": 0.0,
-        "stat_line": "#31 NFL Defense (2026/27) • 29.8 PPG Allowed (5-8)",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png"
+        "stat_line": "#31 NFL Defense (2026/27) • 29.1 PPG Allowed (2-11)",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png"
       },
       {
         "id": "ARI_DEF",
@@ -18803,30 +18803,30 @@
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png"
       },
       {
-        "id": "JAX_HC",
-        "name": "Liam Coen",
-        "team": "JAX",
+        "id": "DET_HC",
+        "name": "Dan Campbell",
+        "team": "DET",
         "position": "HC",
         "pos_rank": 5,
         "pos_total": 32,
         "ovr": 94,
         "grade": "A+",
         "pts_ppr": 0.0,
-        "stat_line": "#5 NFL Head Coach (2026/27) • Bilanz 8-4",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png"
+        "stat_line": "#5 NFL Head Coach (2026/27) • Bilanz 10-3",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png"
       },
       {
-        "id": "DET_HC",
-        "name": "Dan Campbell",
-        "team": "DET",
+        "id": "JAX_HC",
+        "name": "Liam Coen",
+        "team": "JAX",
         "position": "HC",
         "pos_rank": 6,
         "pos_total": 32,
         "ovr": 93,
         "grade": "A+",
         "pts_ppr": 0.0,
-        "stat_line": "#6 NFL Head Coach (2026/27) • Bilanz 9-3",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png"
+        "stat_line": "#6 NFL Head Coach (2026/27) • Bilanz 8-4",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png"
       },
       {
         "id": "MIN_HC",
@@ -18920,16 +18920,29 @@
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png"
       },
       {
-        "id": "GB_HC",
-        "name": "Matt LaFleur",
-        "team": "GB",
+        "id": "CLE_HC",
+        "name": "Todd Monken",
+        "team": "CLE",
         "position": "HC",
         "pos_rank": 14,
         "pos_total": 32,
         "ovr": 85,
         "grade": "B+",
         "pts_ppr": 0.0,
-        "stat_line": "#14 NFL Head Coach (2026/27) • Bilanz 7-5",
+        "stat_line": "#14 NFL Head Coach (2026/27) • Bilanz 8-5",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
+      },
+      {
+        "id": "GB_HC",
+        "name": "Matt LaFleur",
+        "team": "GB",
+        "position": "HC",
+        "pos_rank": 15,
+        "pos_total": 32,
+        "ovr": 84,
+        "grade": "B+",
+        "pts_ppr": 0.0,
+        "stat_line": "#15 NFL Head Coach (2026/27) • Bilanz 7-5",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png"
       },
       {
@@ -18937,51 +18950,25 @@
         "name": "Mike Vrabel",
         "team": "NE",
         "position": "HC",
-        "pos_rank": 15,
-        "pos_total": 32,
-        "ovr": 84,
-        "grade": "B+",
-        "pts_ppr": 0.0,
-        "stat_line": "#15 NFL Head Coach (2026/27) • Bilanz 7-6",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
-      },
-      {
-        "id": "CLE_HC",
-        "name": "Todd Monken",
-        "team": "CLE",
-        "position": "HC",
         "pos_rank": 16,
         "pos_total": 32,
         "ovr": 83,
         "grade": "B+",
         "pts_ppr": 0.0,
-        "stat_line": "#16 NFL Head Coach (2026/27) • Bilanz 7-5",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
-      },
-      {
-        "id": "HOU_HC",
-        "name": "DeMeco Ryans",
-        "team": "HOU",
-        "position": "HC",
-        "pos_rank": 17,
-        "pos_total": 32,
-        "ovr": 83,
-        "grade": "B+",
-        "pts_ppr": 0.0,
-        "stat_line": "#17 NFL Head Coach (2026/27) • Bilanz 5-7",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
+        "stat_line": "#16 NFL Head Coach (2026/27) • Bilanz 7-6",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
       },
       {
         "id": "CAR_HC",
         "name": "Dave Canales",
         "team": "CAR",
         "position": "HC",
-        "pos_rank": 18,
+        "pos_rank": 17,
         "pos_total": 32,
-        "ovr": 82,
-        "grade": "B",
+        "ovr": 83,
+        "grade": "B+",
         "pts_ppr": 0.0,
-        "stat_line": "#18 NFL Head Coach (2026/27) • Bilanz 6-6",
+        "stat_line": "#17 NFL Head Coach (2026/27) • Bilanz 6-6",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png"
       },
       {
@@ -18989,13 +18976,26 @@
         "name": "Dan Quinn",
         "team": "WAS",
         "position": "HC",
+        "pos_rank": 18,
+        "pos_total": 32,
+        "ovr": 82,
+        "grade": "B",
+        "pts_ppr": 0.0,
+        "stat_line": "#18 NFL Head Coach (2026/27) • Bilanz 6-6-1",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png"
+      },
+      {
+        "id": "HOU_HC",
+        "name": "DeMeco Ryans",
+        "team": "HOU",
+        "position": "HC",
         "pos_rank": 19,
         "pos_total": 32,
         "ovr": 81,
         "grade": "B",
         "pts_ppr": 0.0,
-        "stat_line": "#19 NFL Head Coach (2026/27) • Bilanz 5-6-1",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png"
+        "stat_line": "#19 NFL Head Coach (2026/27) • Bilanz 5-8",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
       },
       {
         "id": "DAL_HC",
@@ -19063,16 +19063,29 @@
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png"
       },
       {
-        "id": "PHI_HC",
-        "name": "Nick Sirianni",
-        "team": "PHI",
+        "id": "IND_HC",
+        "name": "Shane Steichen",
+        "team": "IND",
         "position": "HC",
         "pos_rank": 25,
         "pos_total": 32,
         "ovr": 75,
         "grade": "C+",
         "pts_ppr": 0.0,
-        "stat_line": "#25 NFL Head Coach (2026/27) • Bilanz 4-8",
+        "stat_line": "#25 NFL Head Coach (2026/27) • Bilanz 4-9",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
+      },
+      {
+        "id": "PHI_HC",
+        "name": "Nick Sirianni",
+        "team": "PHI",
+        "position": "HC",
+        "pos_rank": 26,
+        "pos_total": 32,
+        "ovr": 74,
+        "grade": "C",
+        "pts_ppr": 0.0,
+        "stat_line": "#26 NFL Head Coach (2026/27) • Bilanz 4-9",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png"
       },
       {
@@ -19080,12 +19093,12 @@
         "name": "Kellen Moore",
         "team": "NO",
         "position": "HC",
-        "pos_rank": 26,
+        "pos_rank": 27,
         "pos_total": 32,
-        "ovr": 74,
+        "ovr": 73,
         "grade": "C",
         "pts_ppr": 0.0,
-        "stat_line": "#26 NFL Head Coach (2026/27) • Bilanz 3-9",
+        "stat_line": "#27 NFL Head Coach (2026/27) • Bilanz 3-9",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png"
       },
       {
@@ -19093,26 +19106,13 @@
         "name": "Kevin Stefanski",
         "team": "ATL",
         "position": "HC",
-        "pos_rank": 27,
-        "pos_total": 32,
-        "ovr": 73,
-        "grade": "C",
-        "pts_ppr": 0.0,
-        "stat_line": "#27 NFL Head Coach (2026/27) • Bilanz 3-9",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png"
-      },
-      {
-        "id": "IND_HC",
-        "name": "Shane Steichen",
-        "team": "IND",
-        "position": "HC",
         "pos_rank": 28,
         "pos_total": 32,
         "ovr": 72,
         "grade": "C",
         "pts_ppr": 0.0,
-        "stat_line": "#28 NFL Head Coach (2026/27) • Bilanz 3-9",
-        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
+        "stat_line": "#28 NFL Head Coach (2026/27) • Bilanz 3-10",
+        "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png"
       },
       {
         "id": "ARI_HC",
@@ -19137,7 +19137,7 @@
         "ovr": 70,
         "grade": "D",
         "pts_ppr": 0.0,
-        "stat_line": "#30 NFL Head Coach (2026/27) • Bilanz 2-10",
+        "stat_line": "#30 NFL Head Coach (2026/27) • Bilanz 2-11",
         "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png"
       },
       {
@@ -19168,5 +19168,5 @@
       }
     ]
   },
-  "last_calibrated_utc": "2026-12-12T21:53:55.449370+00:00"
+  "last_calibrated_utc": "2026-12-13T21:11:44.806214+00:00"
 }
